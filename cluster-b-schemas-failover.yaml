@@ -1,0 +1,187 @@
+cluster: "<cluster-b-schema-registry-url>"
+generated_at_utc: "2026-05-07T03:28:53Z"
+includes_deleted: true
+subjects:
+  - "abc.def.subject-d"
+  - "subject-a"
+  - "subject-b"
+  - "subject-c"
+entries:
+  - subject: "abc.def.subject-d"
+    version: 1
+    schema_id: 7
+    schema_type: "AVRO"
+    deleted: false
+    references:
+    schema: |
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          }
+        ],
+        "name": "SubjectD",
+        "type": "record"
+      }
+  - subject: "subject-a"
+    version: 1
+    schema_id: 1
+    schema_type: "AVRO"
+    deleted: false
+    references:
+    schema: |
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          }
+        ],
+        "name": "SubjectA",
+        "type": "record"
+      }
+  - subject: "subject-a"
+    version: 2
+    schema_id: 2
+    schema_type: "AVRO"
+    deleted: false
+    references:
+    schema: |
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "default": "",
+            "name": "name",
+            "type": "string"
+          }
+        ],
+        "name": "SubjectA",
+        "type": "record"
+      }
+  - subject: "subject-a"
+    version: 3
+    schema_id: 3
+    schema_type: "AVRO"
+    deleted: false
+    references:
+    schema: |
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "default": "",
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "default": 0,
+            "name": "age",
+            "type": "int"
+          }
+        ],
+        "name": "SubjectA",
+        "type": "record"
+      }
+  - subject: "subject-a"
+    version: 4
+    schema_id: 6
+    schema_type: "AVRO"
+    deleted: false
+    references:
+    schema: |
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          },
+          {
+            "default": "",
+            "name": "name",
+            "type": "string"
+          },
+          {
+            "default": 0,
+            "name": "age",
+            "type": "int"
+          },
+          {
+            "default": "",
+            "name": "email",
+            "type": "string"
+          }
+        ],
+        "name": "SubjectA",
+        "type": "record"
+      }
+  - subject: "subject-b"
+    version: 1
+    schema_id: 4
+    schema_type: "AVRO"
+    deleted: false
+    references:
+    schema: |
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          }
+        ],
+        "name": "SubjectB",
+        "type": "record"
+      }
+  - subject: "subject-c"
+    version: 1
+    schema_id: 5
+    schema_type: "AVRO"
+    deleted: false
+    references:
+    schema: |
+      {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string"
+          }
+        ],
+        "name": "SubjectC",
+        "type": "record"
+      }
+schema_id_mapping:
+  - schema_id: 1
+    refs:
+      - subject: "subject-a"
+        version: 1
+  - schema_id: 2
+    refs:
+      - subject: "subject-a"
+        version: 2
+  - schema_id: 3
+    refs:
+      - subject: "subject-a"
+        version: 3
+  - schema_id: 4
+    refs:
+      - subject: "subject-b"
+        version: 1
+  - schema_id: 5
+    refs:
+      - subject: "subject-c"
+        version: 1
+  - schema_id: 6
+    refs:
+      - subject: "subject-a"
+        version: 4
+  - schema_id: 7
+    refs:
+      - subject: "abc.def.subject-d"
+        version: 1

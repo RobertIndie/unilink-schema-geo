@@ -1,0 +1,21 @@
+# UniLinkSchema example: replicate Schema Registry from cluster A to cluster B.
+#
+# Replace placeholders before applying:
+# - <org-namespace>: StreamNative organization namespace.
+# - <cluster-b-ref>: destination standby cluster B reference/name.
+# - <cluster-a-schema-registry-url>: source cluster A Schema Registry URL, usually https://<cluster-a-dns-name>/kafka.
+# - <schema-sync-secret-name>: Secret used by UniLinkSchema to authenticate to the source Schema Registry.
+
+apiVersion: cloud.streamnative.io/v1alpha1
+kind: UniLinkSchema
+metadata:
+  name: schema-a2b
+  namespace: "<org-namespace>"
+spec:
+  destClusterRef: "<cluster-b-ref>"
+  sourceSchemaRegistry:
+    url: "<cluster-a-schema-registry-url>"
+    secretRef: "<schema-sync-secret-name>"
+  subjectMappings:
+    - subjects: ".*"
+      destinationPrefix: ""
